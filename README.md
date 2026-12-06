@@ -2,7 +2,7 @@
 
 An end-to-end vendor analytics project: raw data is ingested and cleaned in Python, explored with EDA, summarised per vendor, and visualised in a Power BI dashboard. The goal is to identify top-performing and low-performing vendors using Gross Profit, Sales, Purchases and Profit Margin.
 
-![Dashboard](https://drive.google.com/file/d/1C9xAsw_2jNFdU4y7bkc-P9ThwMTDHBFA/view?usp=drive_link)
+![Dashboard](https://drive.google.com/file/d/1C9xAsw_2jNFdU4y7bkc-P9ThwMTDHBFA/view?usp=sharing)
 
 ## Objective
 
